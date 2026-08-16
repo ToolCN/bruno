@@ -434,35 +434,35 @@ const S={unlocked:[0],completed:[],curZone:0,vidCtx:'',curGame:0,lives:3,fails:{
 // ===== ZONES =====
 const Z=[
   {id:0,name:'Huggy Wuggy',area:'SECTOR A — GARAGE',color:'#2980b9',rgb:'41,128,185',
-   code:'347',gc:'347',
+   code:'000',gc:'000',
    img:'https://es.gamewallpapers.com/download.php?img=wallpaper_poppy_playtime_01_1920x1080.jpg',
    desc:'El gigante azul guarda el primer fragmento del poder de Spring Trap entre las cajas del garage.',
    vi:'https://www.youtube-nocookie.com/embed/BXeCbRgYLWk',vd:'https://www.youtube-nocookie.com/embed/K9uZSHlI-qE',
    gi:{icon:'🔵',title:'¡ATRAPA A HUGGY!',txt:'Huggy aparece y desaparece. ¡Tócalo 10 veces antes de que se acabe el tiempo! Tienes 30 segundos.'},
    pos:{left:'40px',top:'75px'}},
   {id:1,name:'Mommy Long Legs',area:'SECTOR B — ÁREA DE LAVADO',color:'#e91e8c',rgb:'233,30,140',
-   code:'582',gc:'582',
+   code:'000',gc:'000',
    img:'https://static0.srcdn.com/wordpress/wp-content/uploads/2022/12/project-playtime-mommy-long-legs-cover.jpg',
    desc:'Sus hilos infinitos cubren cada rincón. Corta solo los correctos o activarás sus trampas.',
    vi:'https://www.youtube-nocookie.com/embed/kztcUU9nwNY',vd:'https://www.youtube-nocookie.com/embed/kYWsb_mJn1A',
    gi:{icon:'🕸️',title:'CORTA LOS HILOS',txt:'Corta solo los hilos ROSAS de Mommy. Los demás son trampas. ¡3 errores = pierdes!'},
    pos:{left:'40px',top:'400px'}},
   {id:2,name:'CatNap',area:'SECTOR C — SALA',color:'#8e44ad',rgb:'142,68,173',
-   code:'916',gc:'916',
+   code:'000',gc:'000',
    img:'https://oyster.ignimgs.com/mediawiki/apis.ign.com/poppy-playtime/d/d4/Screenshot_%28275%29.png',
    desc:'El gas rojo llena la sala. Sus pesadillas son reales. Encuentra la salida sin que te atrape.',
    vi:'https://www.youtube-nocookie.com/embed/NMONx-CtReU',vd:'https://www.youtube-nocookie.com/embed/Ewjpz3i4bFM',
    gi:{icon:'😾',title:'LABERINTO DE CATNAP',txt:'Llega a la salida ⭐ sin tocar las sombras. Usa las flechas. CatNap también se mueve...'},
    pos:{left:'520px',top:'160px'}},
   {id:3,name:'Doey (corrompido)',area:'SECTOR D — RECÁMARA 2',color:'#e67e22',rgb:'230,126,34',
-   code:'263',gc:'263',
+   code:'000',gc:'000',
    img:'https://i.ytimg.com/vi/C36hCyNP4n0/hq720.jpg',
    desc:'Spring Trap corrompió su mente. Sus fragmentos están dispersos. Reconstruye la imagen.',
    vi:'https://www.youtube-nocookie.com/embed/0G3fGLhaTgs',vd:'https://www.youtube-nocookie.com/embed/9BbCfvdl3nk',
    gi:{icon:'🧩',title:'RECONSTRUYE A DOEY',txt:'Las piezas están revueltas. Toca dos piezas para intercambiarlas.'},
    pos:{left:'520px',top:'480px'}},
   {id:4,name:'Dr. Harley Sawyer',area:'RECÁMARA PRINCIPAL',color:'#27ae60',rgb:'39,174,96',
-   code:'748',gc:'748',
+   code:'000',gc:'000',
    img:'https://preview.redd.it/the-doctor-harley-sawyer-from-poppy-playtime-chapter-4-v0-zk1vobuohxge1.jpg?width=640&crop=smart&auto=webp&s=7f3efd90ac59be160ea5e060714c801913f2e3ea',
    desc:'El aliado principal de Spring Trap. No usa fuerza — usa inteligencia. El más peligroso.',
    vi:'https://www.youtube-nocookie.com/embed/XPCfEcN87N8',vd:'https://www.youtube-nocookie.com/embed/-S5hxT8YXlU',
@@ -470,7 +470,7 @@ const Z=[
    pos:{left:'1000px',top:'75px'}},
 ];
 const ZF={id:5,name:'Spring Trap + Prototipo',area:'BATALLA FINAL',color:'#c0392b',rgb:'192,57,43',
-  gc:'531',img:'https://i.redd.it/rdh9yazkucsg1.jpeg',
+  gc:'000',img:'https://i.redd.it/rdh9yazkucsg1.jpeg',
   desc:'El momento definitivo. Spring Trap y el Prototipo esperan. Solo el Guardián puede sellarlos.',
   gi:{icon:'⚡',title:'SELLO DE SPRING TRAP',txt:'Memoriza la secuencia y repítela. Empieza con 1 símbolo y llega hasta 5. Como Simon Says.'}};
 
@@ -710,7 +710,7 @@ function pp(d){if(pin.length>=4)return;pin.push(d);updPin();if(pin.length===4)st
 function pdel(){pin.pop();updPin();document.getElementById('lb-err').textContent='';}
 function updPin(){for(let i=0;i<4;i++){const el=document.getElementById('pd'+i);if(pin[i]){el.textContent='●';el.classList.add('f');}else{el.textContent='_';el.classList.remove('f');}}}
 function penter(){
-  if(pin.join('')==='2812'){document.getElementById('lb-err').textContent='';goMap();}
+  if(pin.join('')==='0000'){document.getElementById('lb-err').textContent='';goMap();}
   else{document.getElementById('lb-err').textContent='⚠ CÓDIGO INCORRECTO';pin=[];updPin();}
 }
 
